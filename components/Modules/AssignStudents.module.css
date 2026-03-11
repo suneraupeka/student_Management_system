@@ -1,0 +1,128 @@
+.moduleBanner {
+  background: linear-gradient(135deg, rgba(124,106,255,0.1), rgba(255,106,155,0.07));
+  border: 1px solid rgba(124,106,255,0.2);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bannerCode {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: rgba(124,106,255,0.12);
+  border: 1px solid rgba(124,106,255,0.2);
+  padding: 3px 9px;
+  border-radius: 6px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.bannerName {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.controlBtns { display: flex; gap: 12px; }
+
+.textBtn {
+  background: none; border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px; color: var(--accent);
+  cursor: pointer; padding: 0;
+  transition: opacity 0.15s;
+}
+.textBtn:hover { opacity: 0.7; }
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 24px 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.item:hover { border-color: var(--border2); }
+.item.itemSelected {
+  border-color: rgba(124,106,255,0.35);
+  background: rgba(124,106,255,0.07);
+}
+
+.checkbox {
+  width: 18px; height: 18px;
+  border-radius: 5px;
+  border: 2px solid var(--border2);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s;
+  color: #fff;
+}
+.checkboxChecked {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.studentInfo { flex: 1; min-width: 0; }
+
+.studentName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.studentEmail {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+.enrolledTag {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--success);
+  background: rgba(77,255,180,0.08);
+  border: 1px solid rgba(77,255,180,0.2);
+  padding: 2px 8px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}

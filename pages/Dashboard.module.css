@@ -1,0 +1,175 @@
+.page { padding: 24px 36px 40px; }
+
+/* ─── Stats ──────────────────────── */
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.statCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.statCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}
+.statCard:nth-child(2)::before { background: linear-gradient(90deg, var(--accent2), #ffb36a); }
+.statCard:nth-child(3)::before { background: linear-gradient(90deg, var(--accent3), var(--accent)); }
+
+.statMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.statLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.statIcon {
+  width: 34px; height: 34px;
+  border-radius: 9px;
+  display: flex; align-items: center; justify-content: center;
+}
+.statValue {
+  font-family: 'Syne', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+.statDesc { font-size: 12px; color: var(--muted); }
+
+/* ─── Two-column ─────────────────── */
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.sectionTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ─── Quick Cards ────────────────── */
+.quickGrid { display: flex; flex-direction: column; gap: 10px; }
+.quickCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.quickCard:hover {
+  border-color: rgba(124,106,255,0.3);
+  transform: translateX(4px);
+  box-shadow: var(--card-shadow);
+}
+.quickIcon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.quickLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+.quickValue {
+  font-family: 'Syne', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+  margin-top: 2px;
+}
+.quickValue span {
+  font-size: 13px;
+  color: var(--muted);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+}
+
+/* ─── Recent Students ────────────── */
+.recentStudents {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.recentStudent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.12s;
+}
+.recentStudent:last-child { border-bottom: none; }
+.recentStudent:hover { background: rgba(124,106,255,0.04); }
+.rsName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+.rsEmail {
+  font-size: 11px;
+  color: var(--muted);
+}
+.rsDate {
+  font-size: 11px;
+  color: var(--muted);
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* ─── Activity ───────────────────── */
+.activityList {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.activityItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.activityItem:last-child { border-bottom: none; }
+.dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot_purple { background: var(--accent);  box-shadow: 0 0 7px var(--accent);  }
+.dot_pink   { background: var(--accent2); box-shadow: 0 0 7px var(--accent2); }
+.dot_teal   { background: var(--accent3); box-shadow: 0 0 7px var(--accent3); }
+.activityText { flex: 1; font-size: 13px; color: var(--text2); }
+.activityTime { font-size: 11px; color: var(--muted); flex-shrink: 0; }

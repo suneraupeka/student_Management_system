@@ -1,0 +1,159 @@
+.sidebar {
+  width: 232px;
+  min-width: 232px;
+  height: 100vh;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+  position: relative;
+  z-index: 10;
+}
+
+/* Glowing right edge */
+.sidebar::after {
+  content: '';
+  position: absolute;
+  top: 0; right: -1px;
+  width: 1px; height: 100%;
+  background: linear-gradient(180deg,
+    transparent 0%,
+    var(--accent) 35%,
+    var(--accent2) 65%,
+    transparent 100%);
+  opacity: 0.35;
+}
+
+/* ─── Logo ─────────────────────────────────── */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 28px;
+}
+
+.logoIcon {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+  box-shadow: 0 4px 20px var(--accent-glow);
+  flex-shrink: 0;
+}
+
+.logoName {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800; font-size: 17px;
+  letter-spacing: -0.3px;
+  color: var(--text);
+}
+
+.logoSub {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+/* ─── Nav ──────────────────────────────────── */
+.nav {
+  flex: 1;
+  padding: 0 12px;
+  overflow-y: auto;
+}
+
+.navLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--muted);
+  padding: 0 10px;
+  margin-bottom: 10px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.18s;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  margin-bottom: 3px;
+  border: 1px solid transparent;
+  background: none;
+  text-align: left;
+  position: relative;
+}
+.navItem:hover {
+  color: var(--text2);
+  background: var(--surface2);
+}
+.navItem.active {
+  color: var(--text);
+  background: linear-gradient(135deg,
+    rgba(124,106,255,0.14),
+    rgba(255,106,155,0.07));
+  border-color: rgba(124,106,255,0.2);
+  box-shadow: 0 2px 12px rgba(124,106,255,0.08);
+}
+.navItem.active .navIcon {
+  color: var(--accent);
+}
+
+.navIcon { display: flex; flex-shrink: 0; }
+
+.activeDot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  margin-left: auto;
+}
+
+/* ─── Footer ───────────────────────────────── */
+.footer {
+  padding: 16px 12px 0;
+  border-top: 1px solid var(--border);
+  margin: 0 8px;
+}
+
+.adminCard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  position: relative;
+}
+
+.adminInfo { flex: 1; min-width: 0; }
+.adminName {
+  font-size: 13px; font-weight: 600; color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.adminRole {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-top: 1px;
+}
+
+.onlineDot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 6px var(--success);
+  flex-shrink: 0;
+}
